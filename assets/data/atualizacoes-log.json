@@ -1,7 +1,15 @@
 {
-  "ultimaAtualizacaoSemanal": "2026-12-07",
+  "ultimaAtualizacaoSemanal": "2026-12-14",
   "ultimaAuditoriaTrimestralCapes": "2026-11-18",
   "historico": [
+    {
+      "tipo": "semanal_openalex",
+      "data": "2026-12-14",
+      "fonte": "OpenAlex REST API",
+      "enriquecidas": 19,
+      "novasAdicionadas": 0,
+      "exemplosAdicionados": []
+    },
     {
       "tipo": "semanal_openalex",
       "data": "2026-12-07",
