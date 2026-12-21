@@ -1,7 +1,19 @@
 {
-  "ultimaAtualizacaoSemanal": "2026-12-14",
+  "ultimaAtualizacaoSemanal": "2026-12-21",
   "ultimaAuditoriaTrimestralCapes": "2026-11-18",
   "historico": [
+    {
+      "tipo": "semanal_openalex",
+      "data": "2026-12-21",
+      "fonte": "OpenAlex REST API",
+      "enriquecidas": 19,
+      "novasAdicionadas": 3,
+      "exemplosAdicionados": [
+        "Journal of Sustainable Agriculture and Environment",
+        "Bioresources and Bioprocessing",
+        "Horticulturae"
+      ]
+    },
     {
       "tipo": "semanal_openalex",
       "data": "2026-12-14",
@@ -93,7 +105,7 @@
   ],
   "proximaAuditoriaTrimestralCapes": "2027-02-16",
   "totaisAtuais": {
-    "totalRevistas": 428,
+    "totalRevistas": 431,
     "comScopus": 397,
     "comWos": 357,
     "comAcordoCapes": 270
