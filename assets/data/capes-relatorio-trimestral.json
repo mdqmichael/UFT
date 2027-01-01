@@ -1,19 +1,19 @@
 {
-  "dataAuditoria": "2026-11-18",
-  "proximaAuditoriaPrevista": "2027-02-16",
+  "dataAuditoria": "2027-01-01",
+  "proximaAuditoriaPrevista": "2027-04-01",
   "normativa": "Portaria CAPES nº 120/2024 · PADICT Read & Publish · Instituições Participantes",
-  "totalCatalogo": 404,
+  "totalCatalogo": 431,
   "comAcordoCapesConfirmado": 270,
-  "candidatasEditoraConveniadaCAPES": 85,
-  "verificacoesOnline": 0,
+  "candidatasEditoraConveniadaCAPES": 95,
+  "verificacoesOnline": 40,
   "distribuicaoPorEditoraCAPES": {
-    "Springer Nature": 227,
-    "Elsevier": 79,
-    "Wiley": 21,
+    "Springer Nature": 231,
+    "Elsevier": 81,
+    "Wiley": 24,
     "MDPI": 9,
     "IEEE": 8,
     "ACS": 7,
-    "Royal Society Publishing": 4
+    "Royal Society Publishing": 5
   },
   "requisitosObrigatoriosCAPES": [
     "Identificador ORCID validado e vinculado em meusdados.capes.gov.br",

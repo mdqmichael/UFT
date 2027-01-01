@@ -1,7 +1,14 @@
 {
   "ultimaAtualizacaoSemanal": "2026-12-28",
-  "ultimaAuditoriaTrimestralCapes": "2026-11-18",
+  "ultimaAuditoriaTrimestralCapes": "2027-01-01",
   "historico": [
+    {
+      "tipo": "trimestral_capes",
+      "data": "2027-01-01",
+      "confirmadasCAPES": 270,
+      "candidatasEditoraConveniada": 95,
+      "proximaPrevista": "2027-04-01"
+    },
     {
       "tipo": "semanal_openalex",
       "data": "2026-12-28",
@@ -111,7 +118,7 @@
       ]
     }
   ],
-  "proximaAuditoriaTrimestralCapes": "2027-02-16",
+  "proximaAuditoriaTrimestralCapes": "2027-04-01",
   "totaisAtuais": {
     "totalRevistas": 431,
     "comScopus": 397,
